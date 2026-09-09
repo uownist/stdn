@@ -27,3 +27,17 @@ function findOddNums(array) {
 }
 
 console.log(findOddNums([23, 56, 89, 42, 546]));
+
+function arraySum(array) {
+  const arraynum = [];
+
+  for (const num of array) {
+    if (num % 5 === 0) {
+      arraynum.push(num);
+    }
+  }
+
+  return arraynum;
+}
+
+console.log(arraySum([52, 1, 9, 56, 89, 8, 6, 465, 847894, 651, 32]));
