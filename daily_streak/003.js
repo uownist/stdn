@@ -49,3 +49,19 @@ function namePrint(names) {
 }
 
 console.log(namePrint(["uownist", "comrade", "robot"]));
+
+function getAdultNames(users) {
+  for (const adult of users) {
+    if (adult.age >= 18) {
+      console.log(adult);
+    }
+  }
+}
+
+console.log(
+  getAdultNames([
+    { name: "Rahim", age: 20 },
+    { name: "Ayesha", age: 15 },
+    { name: "Karim", age: 18 },
+  ]),
+);
