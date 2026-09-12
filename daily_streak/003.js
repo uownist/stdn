@@ -78,3 +78,15 @@ function capitalizeAll(words) {
 const input = ["hello", "WORLD", "javaScript", ""];
 const result = capitalizeAll(input);
 console.log(result);
+
+function findMaxBtweenThree(o, t, th) {
+  if (o > t && o > th) {
+    return o;
+  } else if (t > o && t > th) {
+    return t;
+  } else {
+    return th;
+  }
+}
+
+console.log(findMaxBtweenThree(5, 8, 6));
