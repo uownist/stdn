@@ -96,3 +96,16 @@ function checkEvenNumberOrNot(num) {
 }
 
 console.log(checkEvenNumberOrNot(23));
+
+function countVowels(word) {
+  const vowels = ["a", "e", "i", "o", "u"];
+  let vowelsCount = 0;
+
+  for (let char of word.toLowerCase()) {
+    if (vowels.includes(char)) vowelsCount++;
+  }
+
+  return vowelsCount;
+}
+
+console.log(countVowels("JavaScript"));
