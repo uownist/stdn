@@ -41,3 +41,11 @@ function arraySum(array) {
 }
 
 console.log(arraySum([52, 1, 9, 56, 89, 8, 6, 465, 847894, 651, 32]));
+
+function namePrint(names) {
+  for (const n of names) {
+    console.log(`user: ${n}`);
+  }
+}
+
+console.log(namePrint(["uownist", "comrade", "robot"]));
