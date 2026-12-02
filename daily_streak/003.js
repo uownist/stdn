@@ -65,3 +65,16 @@ console.log(
     { name: "Karim", age: 18 },
   ]),
 );
+
+function capitalize(word) {
+  if (!word) return "";
+  return word[0].toUpperCase() + word.slice(1).toLowerCase();
+}
+
+function capitalizeAll(words) {
+  return words.map((word) => capitalize(word));
+}
+
+const input = ["hello", "WORLD", "javaScript", ""];
+const result = capitalizeAll(input);
+console.log(result);
