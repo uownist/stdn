@@ -90,3 +90,9 @@ function findMaxBtweenThree(o, t, th) {
 }
 
 console.log(findMaxBtweenThree(5, 8, 6));
+
+function checkEvenNumberOrNot(num) {
+  return num % 2 === 0;
+}
+
+console.log(checkEvenNumberOrNot(23));
