@@ -1,3 +1,4 @@
+// day: 01
 function porichoy() {
   let name = "uownist";
   let age = 18;
@@ -7,3 +8,28 @@ function porichoy() {
 }
 
 porichoy();
+
+console.log("\n");
+
+// day: 02
+function calculator() {
+  let a = 15;
+  let b = 4;
+
+  // addition
+  console.log(a + b);
+
+  // substraction
+  console.log(a - b);
+
+  // multiplication
+  console.log(a * b);
+
+  // division
+  console.log(a / b);
+
+  // modulas (vagsesh)
+  console.log(a % b);
+}
+
+calculator();
