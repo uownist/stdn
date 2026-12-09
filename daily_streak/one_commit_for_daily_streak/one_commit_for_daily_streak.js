@@ -48,3 +48,24 @@ function checkEvenOrOdd() {
 }
 
 checkEvenOrOdd();
+
+console.log("\n");
+
+// day: 04
+function getGrade(marks) {
+  if (marks >= 80) {
+    return "A";
+  } else if (marks >= 60) {
+    return "B";
+  } else if (marks >= 40) {
+    return "C";
+  } else {
+    return "Fail";
+  }
+}
+
+// ৪টি আলাদা নম্বর দিয়ে টেস্ট করা হলো
+console.log("নম্বর ৮৫ এর গ্রেড:", getGrade(85));
+console.log("নম্বর ৬৫ এর গ্রেড:", getGrade(65));
+console.log("নম্বর ৪৫ এর গ্রেড:", getGrade(45));
+console.log("নম্বর ৩০ এর গ্রেড:", getGrade(30));
