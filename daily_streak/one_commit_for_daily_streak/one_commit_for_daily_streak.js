@@ -64,8 +64,20 @@ function getGrade(marks) {
   }
 }
 
-// ৪টি আলাদা নম্বর দিয়ে টেস্ট করা হলো
 console.log("নম্বর ৮৫ এর গ্রেড:", getGrade(85));
 console.log("নম্বর ৬৫ এর গ্রেড:", getGrade(65));
 console.log("নম্বর ৪৫ এর গ্রেড:", getGrade(45));
 console.log("নম্বর ৩০ এর গ্রেড:", getGrade(30));
+
+console.log("\n");
+
+// day: 05
+function getEvenNumberOneToTwenny() {
+  for (let i = 1; i <= 20; i++) {
+    if (i % 2 === 0) {
+      console.log(i);
+    }
+  }
+}
+
+getEvenNumberOneToTwenny();
