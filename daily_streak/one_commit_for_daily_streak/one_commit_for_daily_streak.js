@@ -81,3 +81,18 @@ function getEvenNumberOneToTwenny() {
 }
 
 getEvenNumberOneToTwenny();
+
+console.log("\n");
+
+// day: 06
+function summationOneTwoHundred() {
+  let sum = 0;
+
+  for (let i = 1; i <= 100; i++) {
+    sum += i;
+  }
+
+  console.log(sum);
+}
+
+summationOneTwoHundred();
