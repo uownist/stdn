@@ -96,3 +96,14 @@ function summationOneTwoHundred() {
 }
 
 summationOneTwoHundred();
+
+console.log("\n");
+
+// day: 06
+function getSquare(n) {
+  return n * n;
+}
+
+console.log(getSquare(5));
+console.log(getSquare(9));
+console.log(getSquare(12));
