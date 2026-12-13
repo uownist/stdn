@@ -107,3 +107,12 @@ function getSquare(n) {
 console.log(getSquare(5));
 console.log(getSquare(9));
 console.log(getSquare(12));
+
+console.log("\n");
+
+// day: 08
+function isAdult(age) {
+  return age >= 18;
+}
+
+console.log(isAdult(19));
