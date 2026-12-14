@@ -116,3 +116,21 @@ function isAdult(age) {
 }
 
 console.log(isAdult(19));
+
+console.log("\n");
+
+// day: 09
+function findMaxNumberInAnArray() {
+  let arr = [12, 5, 8, 20, 3];
+  let maxNum = arr[0];
+
+  for (const num of arr) {
+    if (num > maxNum) {
+      maxNum = num;
+    }
+  }
+
+  console.log(maxNum);
+}
+
+findMaxNumberInAnArray();
