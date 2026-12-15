@@ -134,3 +134,18 @@ function findMaxNumberInAnArray() {
 }
 
 findMaxNumberInAnArray();
+
+console.log("\n");
+
+// day: 10
+function fol() {
+  let arr = ["am", "jam", "lichu", "kola", "kathal"];
+
+  for (const f of arr) {
+    console.log(f);
+  }
+
+  console.log(`Total ${arr.length} ti fol ache`);
+}
+
+fol();
