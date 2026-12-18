@@ -149,3 +149,20 @@ function fol() {
 }
 
 fol();
+
+console.log("\n");
+
+// day: 11
+function studentObj() {
+  let student = {
+    name: "uownist",
+    age: "18",
+    marks: 100,
+  };
+
+  student.city = "Dhaka";
+
+  console.log(student);
+}
+
+studentObj();
