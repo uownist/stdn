@@ -166,3 +166,21 @@ function studentObj() {
 }
 
 studentObj();
+
+console.log("\n");
+
+function findBestStudent() {
+  const students = [
+    { name: "Rafi", marks: 85 },
+    { name: "Nadia", marks: 92 },
+    { name: "Tanvir", marks: 35 },
+  ];
+
+  for (const s of students) {
+    if (s.marks >= 40) {
+      console.log(s);
+    }
+  }
+}
+
+findBestStudent();
